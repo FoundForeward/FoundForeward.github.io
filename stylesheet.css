@@ -101,10 +101,12 @@ heading {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
   font-size: 22px;
   font-weight: 700;
+  color: #1a73e8;
   background: linear-gradient(90deg, #1a73e8, #00bcd4, #4fc3f7, #1a73e8);
   background-size: 300% 100%;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+  -moz-background-clip: text;
   background-clip: text;
   transition: transform 0.35s ease, background-position 0.8s ease;
 }
@@ -130,10 +132,12 @@ name {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
   font-size: 32px;
   font-weight: 700;
+  color: #1a73e8;
   background: linear-gradient(90deg, #1a73e8, #00bcd4, #4fc3f7, #1a73e8);
   background-size: 300% 100%;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+  -moz-background-clip: text;
   background-clip: text;
   animation: nameFlow 3s ease-in-out infinite;
 }
