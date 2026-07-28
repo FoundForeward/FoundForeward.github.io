@@ -126,8 +126,22 @@ papertitle {
 }
 
 name {
+  display: inline-block;
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
   font-size: 32px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #1a73e8, #00bcd4, #4fc3f7, #1a73e8);
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: nameFlow 3s ease-in-out infinite;
+}
+
+@keyframes nameFlow {
+  0% { background-position: 0% 0; }
+  50% { background-position: 100% 0; }
+  100% { background-position: 0% 0; }
 }
 
 .one {
